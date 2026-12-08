@@ -2,17 +2,17 @@
 #include <string>
 using namespace std;
 void display(float l,float b,string u){
-{cout<<"area:"<<l*b<<u<<"²"<<endl;}
-{cout<<"perimeter:"<<2*(l+b)<<u<<endl;}
+{cout<<"area:"<<l*b<<u<<"²";}
+{cout<<"perimeter:"<<2*(l+b)<<u;}
 }
 int main()
 { float l,b;
   string u;
   {cout<<"length:";}
    cin>>l;
-  {cout<<"breadth:"<<endl;}
+  {cout<<"breadth:";}
    cin>>b;
-  {cout<<"unit:"<<endl;}
+  {cout<<"unit:";}
    cin>>u;
 
 display(l,b,u);
