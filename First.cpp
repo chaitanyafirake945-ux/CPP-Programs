@@ -1,4 +1,5 @@
 #include <iostream>
+#include <string>
 using namespace std;
 void display(float l,float b,string u){
 {cout<<"area:-"<<l*b<<u<<"²"<<endl;}
