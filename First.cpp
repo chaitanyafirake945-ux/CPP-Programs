@@ -1,12 +1,12 @@
 #include <iostream>
 using namespace std;
 void display(float l,float b,string u){
-{cout<<"area:-"<<l*b<<u;}
+{cout<<"area:-"<<l*b<<u<<"²";}
 {cout<<"parameter:-"<<2*(l+b)<<u;}
 }
 int main()
 { float l,b;
-  string a;
+  string u;
   {cout<<"length :- "<<endl;}
    cin>>l;
   {cout<<"breath :-"<<endl;}
