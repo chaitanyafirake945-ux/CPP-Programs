@@ -8,9 +8,9 @@ void display(float l,float b,string u){
 int main()
 { float l,b;
   string u;
-  {cout<<"length :- "<<endl;}
+  {cout<<"length :-";}
    cin>>l;
-  {cout<<"breath :-"<<endl;}
+  {cout<<"breadth :-"<<endl;}
    cin>>b;
   {cout<<"unit:-"<<endl;}
    cin>>u;
