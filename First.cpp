@@ -2,7 +2,7 @@
 #include <string>
 using namespace std;
 void display(float l,float b,string u){
-{cout<<"area:"<<l*b<<u<<"²";}
+{cout<<"area:"<<l*b<<u<<"²"<<endl;}
 {cout<<"perimeter:"<<2*(l+b)<<u;}
 }
 int main()
