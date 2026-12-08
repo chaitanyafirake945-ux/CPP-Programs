@@ -3,7 +3,7 @@
 using namespace std;
 void display(float l,float b,string u){
 {cout<<"area:-"<<l*b<<u<<"²"<<endl;}
-{cout<<"parameter:-"<<2*(l+b)<<u<<endl;}
+{cout<<"perimeter:-"<<2*(l+b)<<u<<endl;}
 }
 int main()
 { float l,b;
